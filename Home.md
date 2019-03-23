@@ -9,4 +9,5 @@ ffmpeg -i in.mp4 -c:a copy -filter:v "crop=1920:1080:250:0" out.mp4 - crop down 
 -pix_fmt yuv420p - convert to 4:2:0
 
 -ss start time (before input file)
+
 -t duration (after input file)
